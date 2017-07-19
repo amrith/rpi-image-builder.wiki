@@ -23,7 +23,7 @@ This quick start guide assumes that you are starting with a freshly installed Li
 
 5. Choose the elements you want in your image and build it
 
-The quickest way to do this is to consult the build.bash script provided in rpi-image-builder/tools, update the WiFi information for the location where you'll be using the Raspberry Pi, and running it.
+The quickest way to do this is to consult the build.bash script provided in [rpi-image-builder/tools](https://github.com/amrith/rpi-image-builder/blob/master/tools/build.bash), update the WiFi information for the location where you'll be using the Raspberry Pi, and running it.
 
     `build.bash`
 
